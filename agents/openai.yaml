@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dream"
+  short_description: "Ruminate, web-search, stress-test, and generate unusual ideas."
+  default_prompt: "Use Dream to ruminate on my rough direction, search for prior work, stress-test the ideas hard, and produce readable high-potential candidates."
